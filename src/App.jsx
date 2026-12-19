@@ -354,7 +354,7 @@ export default function App() {
     <span className="pill good">FOB válido</span>
   )
   const fleteLabel = 'FLETE USD'
-  const estado = con ? 'CON NOVEDAD PI04' : 'SIN NOVEDAD / TRM4'
+  const estado = con ? 'CON NOVEDAD PI04' : 'SIN NOVEDAD PI04 / TRM4'
 
   const sepComma = sepK === 'coma'
   const decV = dec === 'full' ? 'full' : parseInt(dec, 10)
@@ -468,7 +468,7 @@ export default function App() {
             value={s.novedad}
             onChange={(v) => edit('novedad', v)}
             opts={[
-              ['sin', 'SIN NOVEDAD / TRM4'],
+              ['sin', 'SIN NOVEDAD PI04 / TRM4'],
               ['con', 'CON NOVEDAD PI04'],
             ]}
           />
