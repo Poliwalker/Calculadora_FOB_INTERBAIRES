@@ -457,8 +457,8 @@ export default function App() {
       <style>{CSS}</style>
       <div className="wrap">
         <div className="top">
-          <h1>Calculadora aduanera FOB / CFR / Seguro</h1>
-          <p>Aduana Ezeiza · Importes en USD{s.moneda !== 'USD' ? ' · Flete en ' + s.moneda : ''}</p>
+          <h1>Calculadora Interbaires para sacar FOB </h1>
+          <p>Interbaires depósito 12003 Ezeiza{s.moneda !== 'USD' ? ' · Flete en ' + s.moneda : ''}</p>
         </div>
 
         <section className="card" aria-label="Encabezado">
